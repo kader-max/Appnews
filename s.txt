@@ -1,0 +1,6 @@
+  apiKey: "AIzaSyDE0QCit7j0GWIdhJHml8dPSjWw3qJg8oA",
+  authDomain: "appnews-d893d.firebaseapp.com",
+  projectId: "appnews-d893d",
+  storageBucket: "appnews-d893d.firebasestorage.app",
+  messagingSenderId: "203963614252",
+  appId: "1:203963614252:web:fd0dfdf103a38f0b3fbd89"
